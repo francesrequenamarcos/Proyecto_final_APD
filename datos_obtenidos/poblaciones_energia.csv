@@ -1,0 +1,20 @@
+comunidad_autonoma;energia_total_consumida;total;ratio_consumo;clasificacion_energia
+andalucia             ;3.641.310;17.239.232;0,2112222865;eficiente
+aragon                ;1.558.553;2.695.668;0,5781694927;desperdicio
+canarias              ;151.740;4.457.724;0,0340397925;eficiente
+cantabria             ;651.711;1.183.126;0,5508382032;regular
+castilla_la_mancha    ;1.539.698;4.197.706;0,3667951019;regular
+castilla_y_leon       ;2.180.795;4.776.700;0,456548454;regular
+cataluña              ;6.305.842;16.069.486;0,3924109334;regular
+ceuta                 ;;166.458;;DATOS_FALTANTES
+comunidad_de_madrid   ;1.348.800;14.003.430;0,0963192589;eficiente
+comunidad_foral_de_nav;1.160.788;1.356.676;0,8556118041;desperdicio
+comunidad_valenciana  ;4.424.584;10.633.082;0,4161149138;regular
+extremadura           ;633.703;2.105.580;0,30096363;regular
+galicia               ;1.746.545;5.406.706;0,3230331;regular
+illes_balears         ;61.297;2.442.806;0,0250928645;eficiente
+la_rioja              ;237.270;648.798;0,365707046;regular
+melilla               ;;171.622;;DATOS_FALTANTES
+pais_vasco            ;2.947.592;4.460.904;0,6607611372;desperdicio
+principado_de_asturias;1.382.405;2.016.056;0,6856977187;desperdicio
+region_de_murcia      ;1.121.886;3.143.866;0,3568491787;regular

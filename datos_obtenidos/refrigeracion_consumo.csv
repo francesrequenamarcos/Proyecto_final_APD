@@ -1,0 +1,14 @@
+Producto_energético;Unidades;cantidad;Uso
+ELECTRICIDAD                     ;GWh     ;1707.57;Agua Caliente Sanitaria
+CALOR DERIVADO                   ;TJ (NCV);0;Agua Caliente Sanitaria
+GAS                              ;TJ (GCV);0;Agua Caliente Sanitaria
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Agua Caliente Sanitaria
+PRODUCTOS PETROLÍFEROS           ;kt      ;0;Agua Caliente Sanitaria
+GLP                              ;kt      ;0;Agua Caliente Sanitaria
+Otro queroseno                   ;kt      ;0;Agua Caliente Sanitaria
+Gasóleo                          ;kt      ;0;Agua Caliente Sanitaria
+RENOVABLES Y RESIDUOS            ;TJ (NCV);0;Agua Caliente Sanitaria
+Solar térmica                    ;TJ (NCV);0;Agua Caliente Sanitaria
+Biomasa (excluido carbón vegetal);TJ (NCV);0;Agua Caliente Sanitaria
+Biogases                         ;TJ (NCV);0;Agua Caliente Sanitaria
+Calor ambiente                   ;TJ (NCV);0;Agua Caliente Sanitaria

@@ -1,0 +1,31 @@
+Informe,Informe del sistema eléctrico 2024
+Título,Mapa de generación por Comunidades Autónomas
+Sistema Eléctrico,Nacional por CC.AA
+Magnitud,GWh
+,
+"Comunidad autónoma;""Generación eléctrica (GWh)""",
+Andalucía;30460,
+Aragón;21893,
+Asturias;7775,
+Cantabria;533,
+Castilla La Mancha;30743,
+Castilla y León;27080,
+Cataluña;37510,
+Ceuta;186,
+Madrid;1213,
+Comunidad Valenciana;15156,
+Extremadura;31108,
+Galicia;23077,
+Islas Baleares;4483,
+Islas Canarias;8895,
+La Rioja;1957,
+Melilla;203,
+Murcia;8074,
+Navarra;6467,
+País Vasco;5423,
+,
+Estado,Información elaborada con datos provisionales a enero del 2025
+,
+Fecha exportación,31/10/2025 - 14:33:49
+,
+Fuente,www.ree.es

@@ -1,0 +1,14 @@
+Producto_energético;Unidades;cantidad;Uso
+ELECTRICIDAD                     ;GWh     ;0;Otros usos
+CALOR DERIVADO                   ;TJ (NCV);0;Otros usos
+GAS                              ;TJ (GCV);0;Otros usos
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Otros usos
+PRODUCTOS PETROLÍFEROS           ;kt      ;0;Otros usos
+GLP                              ;kt      ;0;Otros usos
+Otro queroseno                   ;kt      ;0;Otros usos
+Gasóleo                          ;kt      ;0;Otros usos
+RENOVABLES Y RESIDUOS            ;TJ (NCV);0;Otros usos
+Solar térmica                    ;TJ (NCV);0;Otros usos
+Biomasa (excluido carbón vegetal);TJ (NCV);0;Otros usos
+Biogases                         ;TJ (NCV);0;Otros usos
+Calor ambiente                   ;TJ (NCV);0;Otros usos

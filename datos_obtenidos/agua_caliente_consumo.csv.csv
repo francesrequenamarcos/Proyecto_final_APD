@@ -1,0 +1,13 @@
+Producto_energético;Unidades;cantidad
+ELECTRICIDAD                     ;GWh     ;5463.01
+CALOR DERIVADO                   ;TJ (NCV);0
+GAS                              ;TJ (GCV);58197.34
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0
+PRODUCTOS PETROLÍFEROS           ;kt      ;451.78
+GLP                              ;kt      ;338.66
+Otro queroseno                   ;kt      ;0
+Gasóleo                          ;kt      ;113.11
+RENOVABLES Y RESIDUOS            ;TJ (NCV);16140.9
+Solar térmica                    ;TJ (NCV);11385.88
+Biomasa (excluido carbón vegetal);TJ (NCV);1581.28
+Biogases                         ;TJ (NCV);0

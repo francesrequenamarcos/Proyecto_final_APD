@@ -1,0 +1,77 @@
+Producto_energético;Unidades;cantidad;Uso
+ELECTRICIDAD                     ;GWh     ;1707.57;Refrigeracion
+CALOR DERIVADO                   ;TJ (NCV);0;Refrigeracion
+GAS                              ;TJ (GCV);0;Refrigeracion
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Refrigeracion
+PRODUCTOS PETROLÍFEROS           ;kt      ;0;Refrigeracion
+GLP                              ;kt      ;0;Refrigeracion
+Otro queroseno                   ;kt      ;0;Refrigeracion
+Gasóleo                          ;kt      ;0;Refrigeracion
+RENOVABLES Y RESIDUOS            ;TJ (NCV);0;Refrigeracion
+Solar térmica                    ;TJ (NCV);0;Refrigeracion
+Biomasa (excluido carbón vegetal);TJ (NCV);0;Refrigeracion
+Biogases                         ;TJ (NCV);0;Refrigeracion
+Calor ambiente                   ;TJ (NCV);0;Refrigeracion
+ELECTRICIDAD                     ;GWh     ;0;Otros usos
+CALOR DERIVADO                   ;TJ (NCV);0;Otros usos
+GAS                              ;TJ (GCV);0;Otros usos
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Otros usos
+PRODUCTOS PETROLÍFEROS           ;kt      ;0.02;Otros usos
+GLP                              ;kt      ;0;Otros usos
+Otro queroseno                   ;kt      ;0;Otros usos
+Gasóleo                          ;kt      ;0;Otros usos
+RENOVABLES Y RESIDUOS            ;TJ (NCV);0;Otros usos
+Solar térmica                    ;TJ (NCV);0;Otros usos
+Biomasa (excluido carbón vegetal);TJ (NCV);0;Otros usos
+Biogases                         ;TJ (NCV);0;Otros usos
+Calor ambiente                   ;TJ (NCV);0;Otros usos
+ELECTRICIDAD                     ;GWh     ;53797.43;Iluminiacion Electrodomesticos
+CALOR DERIVADO                   ;TJ (NCV);0;Iluminiacion Electrodomesticos
+GAS                              ;TJ (GCV);0;Iluminiacion Electrodomesticos
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Iluminiacion Electrodomesticos
+PRODUCTOS PETROLÍFEROS           ;kt      ;0;Iluminiacion Electrodomesticos
+GLP                              ;kt      ;0;Iluminiacion Electrodomesticos
+Otro queroseno                   ;kt      ;0;Iluminiacion Electrodomesticos
+Gasóleo                          ;kt      ;0;Iluminiacion Electrodomesticos
+RENOVABLES Y RESIDUOS            ;TJ (NCV);0;Iluminiacion Electrodomesticos
+Solar térmica                    ;TJ (NCV);0;Iluminiacion Electrodomesticos
+Biomasa (excluido carbón vegetal);TJ (NCV);0;Iluminiacion Electrodomesticos
+Biogases                         ;TJ (NCV);0;Iluminiacion Electrodomesticos
+Calor ambiente                   ;TJ (NCV);0;Iluminiacion Electrodomesticos
+ELECTRICIDAD                     ;GWh     ;6795.37;Cocina
+CALOR DERIVADO                   ;TJ (NCV);0;Cocina
+GAS                              ;TJ (GCV);14826.56;Cocina
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Cocina
+PRODUCTOS PETROLÍFEROS           ;kt      ;136.2;Cocina
+GLP                              ;kt      ;136.2;Cocina
+Otro queroseno                   ;kt      ;0;Cocina
+Gasóleo                          ;kt      ;0;Cocina
+RENOVABLES Y RESIDUOS            ;TJ (NCV);813.87;Cocina
+Solar térmica                    ;TJ (NCV);0;Cocina
+Biomasa (excluido carbón vegetal);TJ (NCV);813.87;Cocina
+Biogases                         ;TJ (NCV);0;Cocina
+Calor ambiente                   ;TJ (NCV);0;Cocina
+ELECTRICIDAD                     ;GWh     ;5463.01;Agua Caliente Sanitaria
+CALOR DERIVADO                   ;TJ (NCV);0;Agua Caliente Sanitaria
+GAS                              ;TJ (GCV);58197.34;Agua Caliente Sanitaria
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Agua Caliente Sanitaria
+PRODUCTOS PETROLÍFEROS           ;kt      ;451.78;Agua Caliente Sanitaria
+GLP                              ;kt      ;338.66;Agua Caliente Sanitaria
+Otro queroseno                   ;kt      ;0;Agua Caliente Sanitaria
+Gasóleo                          ;kt      ;113.11;Agua Caliente Sanitaria
+RENOVABLES Y RESIDUOS            ;TJ (NCV);16140.9;Agua Caliente Sanitaria
+Solar térmica                    ;TJ (NCV);11385.88;Agua Caliente Sanitaria
+Biomasa (excluido carbón vegetal);TJ (NCV);1581.28;Agua Caliente Sanitaria
+Biogases                         ;TJ (NCV);0;Agua Caliente Sanitaria
+ELECTRICIDAD                     ;GWh     ;5387.81;Calefaccion
+CALOR DERIVADO                   ;TJ (NCV);0;Calefaccion
+GAS                              ;TJ (GCV);62999.1;Calefaccion
+COMBUSTIBLES FÓSILES SÓLIDOS     ;kt      ;0;Calefaccion
+PRODUCTOS PETROLÍFEROS           ;kt      ;1545.84;Calefaccion
+GLP                              ;kt      ;286.29;Calefaccion
+Otro queroseno                   ;kt      ;0;Calefaccion
+Gasóleo                          ;kt      ;1259.55;Calefaccion
+RENOVABLES Y RESIDUOS            ;TJ (NCV);82674.36;Calefaccion
+Solar térmica                    ;TJ (NCV);909.84;Calefaccion
+Biomasa (excluido carbón vegetal);TJ (NCV);74741.86;Calefaccion
+Biogases                         ;TJ (NCV);0;Calefaccion
